@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b4b41"/>
+      <stop offset="1" stop-color="#0c2b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="135" y="130" width="242" height="106" rx="34" fill="#f0a44c"/>
+  <rect x="226" y="164" width="60" height="16" rx="8" fill="#173f38"/>
+  <rect x="116" y="204" width="280" height="198" rx="40" fill="#fff6e5"/>
+  <text x="256" y="350" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="142" font-weight="800" fill="#173f38">料</text>
+</svg>

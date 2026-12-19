@@ -1,0 +1,7 @@
+packages:
+  - '.'
+
+# pnpm 11 keeps project settings in pnpm-workspace.yaml. A flat node_modules
+# tree is required here because Node 24 on Windows does not resolve directory
+# junctions inside the default pnpm virtual store in this environment.
+nodeLinker: hoisted
